@@ -249,6 +249,7 @@
     text-align: center;
     gap: 10px;
     padding: 16px;
+    overflow: hidden;
   }
 
   .gallery-item .icon {
@@ -259,6 +260,23 @@
   .gallery-item span {
     font-weight: 600;
     font-size: 0.95rem;
+  }
+
+  .gallery-item.has-photo {
+    padding: 0;
+    border-style: solid;
+    border-color: var(--border);
+  }
+
+  .gallery-item.has-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  .gallery-item.has-photo:hover img {
+    transform: scale(1.05);
   }
 
   /* Contact */
@@ -443,11 +461,11 @@
       <p>Check out some of our recent work. Upload your own photos to replace these placeholders.</p>
     </div>
     <div class="gallery-grid">
-      <div class="gallery-item"><div class="icon">&#128247;</div><span>Place your photo here</span></div>
-      <div class="gallery-item"><div class="icon">&#128247;</div><span>Place your photo here</span></div>
-      <div class="gallery-item"><div class="icon">&#128247;</div><span>Place your photo here</span></div>
-      <div class="gallery-item"><div class="icon">&#128247;</div><span>Place your photo here</span></div>
-      <div class="gallery-item"><div class="icon">&#128247;</div><span>Place your photo here</span></div>
+      <div class="gallery-item has-photo"><img src="images/gallery/gallery-1.jpg" alt="Garage wall insulation and vapor barrier installation" loading="lazy"></div>
+      <div class="gallery-item has-photo"><img src="images/gallery/gallery-2.jpg" alt="Garage wall insulation with window trim-out" loading="lazy"></div>
+      <div class="gallery-item has-photo"><img src="images/gallery/gallery-3.jpg" alt="Plumbing and electrical rough-in work" loading="lazy"></div>
+      <div class="gallery-item has-photo"><img src="images/gallery/gallery-4.jpg" alt="Copper plumbing rough-in near garage entry" loading="lazy"></div>
+      <div class="gallery-item has-photo"><img src="images/gallery/gallery-5.jpg" alt="Plumbing manifold and electrical panel installation" loading="lazy"></div>
       <div class="gallery-item"><div class="icon">&#128247;</div><span>Place your photo here</span></div>
     </div>
   </div>
